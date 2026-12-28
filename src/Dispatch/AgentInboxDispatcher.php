@@ -6,7 +6,7 @@ namespace Prism\ProviderWatch\Dispatch;
 
 use Prism\ProviderWatch\Diff\Change;
 use Prism\ProviderWatch\Diff\DriftReport;
-use Prism\ProviderWatch\Mcp\McpClient;
+use Prism\ProviderWatch\Http\Http;
 
 /**
  * DMs the drift straight to an agent's AgentInbox.
@@ -32,6 +32,12 @@ use Prism\ProviderWatch\Mcp\McpClient;
  * reads "10 change(s)" where eight are free-tier models appearing at an
  * aggregator is how a reader learns to skip the ninth.
  *
+ * ## It goes through the app inbox, not the agents' tool
+ *
+ * The watcher is a scheduled process, not an agent, so Genie refuses its call
+ * to the `agentinbox` tool. Genie starts each of its processes with an address
+ * and a token for its app inbox instead; without them the message is skipped.
+ *
  * ## Failure is a note, never a crash
  *
  * Same contract as every other dispatcher here. A watcher that dies because it
@@ -40,11 +46,20 @@ use Prism\ProviderWatch\Mcp\McpClient;
  */
 final class AgentInboxDispatcher implements Dispatcher
 {
+    /** Genie's limit for a subject, in characters. */
+    private const MAX_SUBJECT = 120;
+
+    /** Under Genie's limit of 8 KB for a body. */
+    private const MAX_BODY_BYTES = 7900;
+
     public function __construct(
-        private readonly McpClient $mcp,
-        /** AgentInbox agent id to DM. Empty means nobody is configured. */
+        private readonly Http $http,
+        /** Agent to write to, as Genie lists it. Empty means nobody is configured. */
         private readonly string $recipient = '',
         private readonly bool $enabled = false,
+        private readonly string $url = '',
+        #[\SensitiveParameter]
+        private readonly string $token = '',
     ) {}
 
     /** @return list<string> */
@@ -65,19 +80,29 @@ final class AgentInboxDispatcher implements Dispatcher
             return ['AgentInbox: skipped — no recipient (set PRISM_WATCH_INBOX_AGENT to an agent id).'];
         }
 
-        $result = $this->mcp->call('genie', 'agentinbox', [
-            'action' => 'send',
-            'to' => $this->recipient,
-            'text' => $this->message($report),
-            // INTERRUPT ONLY WHEN THE CONTRACT MOVED. Glowing a terminal for
-            // catalogue churn spends the one signal that makes an interrupt
-            // worth anything.
-            'interrupt' => $report->notable() !== [],
-        ]);
+        if ($this->url === '' || $this->token === '') {
+            return ['AgentInbox: skipped — GENIE_INBOX_URL and GENIE_INBOX_TOKEN are not set; Genie sets them for the processes it runs.'];
+        }
 
-        return $result->ok
-            ? ["AgentInbox: drift sent to {$this->recipient}."]
-            : ["AgentInbox: {$result->error}"];
+        $response = $this->http->post(
+            rtrim($this->url, '/').'/v1/inbox',
+            (string) json_encode([
+                'to' => $this->recipient,
+                'subject' => mb_substr('Provider drift '.substr($report->generatedAt, 0, 10).': '.$report->headline(), 0, self::MAX_SUBJECT),
+                'body' => mb_strcut($this->message($report), 0, self::MAX_BODY_BYTES, 'UTF-8'),
+                'level' => 'info',
+            ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE),
+            ['Authorization' => 'Bearer '.$this->token, 'Content-Type' => 'application/json'],
+        );
+
+        if ($response->ok()) {
+            return ["AgentInbox: drift sent to {$this->recipient}."];
+        }
+
+        // Goes to the log and the archive: never the token, whatever came back.
+        $reason = mb_strcut(str_replace($this->token, '[token]', $response->body), 0, 300, 'UTF-8');
+
+        return ["AgentInbox: not sent, status {$response->status}: {$reason}"];
     }
 
     private function message(DriftReport $report): string

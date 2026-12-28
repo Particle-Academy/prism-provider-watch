@@ -114,9 +114,11 @@ final class RunCommand extends Command
         );
 
         $dispatchers[] = new AgentInboxDispatcher(
-            $mcp,
+            $http,
             (string) $input->getOption('inbox-agent'),
             (bool) $input->getOption('inbox') || getenv('PRISM_WATCH_INBOX') === '1',
+            getenv('GENIE_INBOX_URL') ?: '',
+            getenv('GENIE_INBOX_TOKEN') ?: '',
         );
 
         $outcomes = [];
