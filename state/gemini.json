@@ -5,11 +5,10 @@
             "ok": true,
             "note": "",
             "data": {
-                "count": 39,
+                "count": 37,
                 "models": [
                     "deep-research-max-preview-04-2026",
                     "deep-research-preview-04-2026",
-                    "gemini-2.5-computer-use-preview-10-2025",
                     "gemini-2.5-flash",
                     "gemini-2.5-flash-image",
                     "gemini-2.5-flash-lite",
@@ -21,7 +20,6 @@
                     "gemini-3.1-flash-image",
                     "gemini-3.1-flash-lite",
                     "gemini-3.1-flash-lite-image",
-                    "gemini-3.1-flash-lite-preview",
                     "gemini-3.1-flash-live-preview",
                     "gemini-3.1-flash-tts-preview",
                     "gemini-3.1-pro-preview",
@@ -40,7 +38,7 @@
                     "gemini-embedding-2",
                     "gemini-flash-latest",
                     "gemini-flash-lite-latest",
-                    "gemini-omni-flash-preview",
+                    "gemini-helium",
                     "gemini-pro-latest",
                     "gemma-4-26b-a4b-it",
                     "gemma-4-31b-it",
@@ -60,12 +58,6 @@
                         "cache_read": 0.2,
                         "cache_write": null
                     },
-                    "gemini-2.5-computer-use-preview-10-2025": {
-                        "input": 1.25,
-                        "output": 10,
-                        "cache_read": null,
-                        "cache_write": null
-                    },
                     "gemini-2.5-flash": {
                         "input": 0.3,
                         "output": 2.5,
@@ -75,7 +67,7 @@
                     "gemini-2.5-flash-image": {
                         "input": 0.3,
                         "output": 2.5,
-                        "cache_read": 0.075,
+                        "cache_read": null,
                         "cache_write": null
                     },
                     "gemini-2.5-flash-lite": {
@@ -91,9 +83,9 @@
                         "cache_write": null
                     },
                     "gemini-2.5-pro": {
-                        "input": 1.25,
-                        "output": 10,
-                        "cache_read": 0.125,
+                        "input": 1.5,
+                        "output": 7.5,
+                        "cache_read": 0.15,
                         "cache_write": null
                     },
                     "gemini-2.5-pro-preview-tts": {
@@ -132,12 +124,6 @@
                         "cache_read": null,
                         "cache_write": null
                     },
-                    "gemini-3.1-flash-lite-preview": {
-                        "input": 0.25,
-                        "output": 1.5,
-                        "cache_read": 0.025,
-                        "cache_write": null
-                    },
                     "gemini-3.1-flash-live-preview": {
                         "input": 0.75,
                         "output": 4.5,
@@ -164,7 +150,7 @@
                     },
                     "gemini-3.5-flash": {
                         "input": 1.5,
-                        "output": 9,
+                        "output": 7.5,
                         "cache_read": 0.15,
                         "cache_write": null
                     },
@@ -181,33 +167,33 @@
                         "cache_write": null
                     },
                     "gemini-3.6-flash": {
-                        "input": 0.75,
-                        "output": 3.75,
-                        "cache_read": 0.075,
+                        "input": 1.5,
+                        "output": 7.5,
+                        "cache_read": 0.15,
                         "cache_write": null
                     },
                     "gemini-3.7-flash": {
-                        "input": 0.75,
-                        "output": 3.75,
-                        "cache_read": 0.075,
+                        "input": 1.5,
+                        "output": 7.5,
+                        "cache_read": 0.15,
                         "cache_write": null
                     },
                     "gemini-3.8-flash": {
-                        "input": 0.75,
-                        "output": 3.75,
-                        "cache_read": 0.075,
+                        "input": 1.5,
+                        "output": 7.5,
+                        "cache_read": 0.15,
                         "cache_write": null
                     },
                     "gemini-4-argon": {
-                        "input": 2,
-                        "output": 10,
-                        "cache_read": 0.1,
+                        "input": 4,
+                        "output": 20,
+                        "cache_read": 0.2,
                         "cache_write": null
                     },
                     "gemini-4-carbon": {
-                        "input": 2,
-                        "output": 10,
-                        "cache_read": 0.1,
+                        "input": 4,
+                        "output": 20,
+                        "cache_read": 0.2,
                         "cache_write": null
                     },
                     "gemini-4-hydrogen": {
@@ -235,9 +221,9 @@
                         "cache_write": null
                     },
                     "gemini-flash-latest": {
-                        "input": 0.75,
-                        "output": 3.75,
-                        "cache_read": 0.075,
+                        "input": 1.5,
+                        "output": 7.5,
+                        "cache_read": 0.15,
                         "cache_write": null
                     },
                     "gemini-flash-lite-latest": {
@@ -246,10 +232,10 @@
                         "cache_read": 0.03,
                         "cache_write": null
                     },
-                    "gemini-omni-flash-preview": {
+                    "gemini-helium": {
                         "input": 1.5,
-                        "output": 17.5,
-                        "cache_read": null,
+                        "output": 7.5,
+                        "cache_read": 0.075,
                         "cache_write": null
                     },
                     "gemini-pro-latest": {
@@ -271,14 +257,14 @@
                         "cache_write": null
                     },
                     "lyria-3-clip-preview": {
-                        "input": 0,
-                        "output": 0,
+                        "input": null,
+                        "output": null,
                         "cache_read": null,
                         "cache_write": null
                     },
                     "lyria-3-pro-preview": {
-                        "input": 0,
-                        "output": 0,
+                        "input": null,
+                        "output": null,
                         "cache_read": null,
                         "cache_write": null
                     }
@@ -289,8 +275,36 @@
             "ok": true,
             "note": "",
             "data": {
-                "latest": "v3.6.1",
+                "latest": "v3.12.0",
                 "entries": [
+                    {
+                        "id": "tag:github.com,2008:Repository/899744518/v3.12.0",
+                        "title": "v3.12.0"
+                    },
+                    {
+                        "id": "tag:github.com,2008:Repository/899744518/v3.11.1",
+                        "title": "v3.11.1"
+                    },
+                    {
+                        "id": "tag:github.com,2008:Repository/899744518/v3.11.0",
+                        "title": "v3.11.0"
+                    },
+                    {
+                        "id": "tag:github.com,2008:Repository/899744518/v3.10.0",
+                        "title": "v3.10.0"
+                    },
+                    {
+                        "id": "tag:github.com,2008:Repository/899744518/v3.9.0",
+                        "title": "v3.9.0"
+                    },
+                    {
+                        "id": "tag:github.com,2008:Repository/899744518/v3.8.0",
+                        "title": "v3.8.0"
+                    },
+                    {
+                        "id": "tag:github.com,2008:Repository/899744518/v3.7.0",
+                        "title": "v3.7.0"
+                    },
                     {
                         "id": "tag:github.com,2008:Repository/899744518/v3.6.1",
                         "title": "v3.6.1"
@@ -302,34 +316,6 @@
                     {
                         "id": "tag:github.com,2008:Repository/899744518/v3.5.0",
                         "title": "v3.5.0"
-                    },
-                    {
-                        "id": "tag:github.com,2008:Repository/899744518/v3.4.0",
-                        "title": "v3.4.0"
-                    },
-                    {
-                        "id": "tag:github.com,2008:Repository/899744518/v3.3.0",
-                        "title": "v3.3.0"
-                    },
-                    {
-                        "id": "tag:github.com,2008:Repository/899744518/v3.2.0",
-                        "title": "v3.2.0"
-                    },
-                    {
-                        "id": "tag:github.com,2008:Repository/899744518/v3.1.0",
-                        "title": "v3.1.0"
-                    },
-                    {
-                        "id": "tag:github.com,2008:Repository/899744518/v3.0.0",
-                        "title": "v3.0.0"
-                    },
-                    {
-                        "id": "tag:github.com,2008:Repository/899744518/v2.34.0",
-                        "title": "v2.34.0"
-                    },
-                    {
-                        "id": "tag:github.com,2008:Repository/899744518/v2.33.0",
-                        "title": "v2.33.0"
                     }
                 ]
             }

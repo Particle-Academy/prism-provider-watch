@@ -20,11 +20,11 @@
                     "claude-opus-4-8",
                     "claude-opus-5",
                     "claude-opus-5-5",
-                    "claude-sonnet-4-5",
-                    "claude-sonnet-4-5-20250929",
+                    "claude-opus-5-6",
                     "claude-sonnet-4-6",
                     "claude-sonnet-5",
-                    "claude-sonnet-5-5"
+                    "claude-sonnet-5-5",
+                    "claude-sonnet-5-6"
                 ],
                 "prices": {
                     "claude-fable-5": {
@@ -105,17 +105,11 @@
                         "cache_read": 0.2,
                         "cache_write": 5
                     },
-                    "claude-sonnet-4-5": {
-                        "input": 3,
-                        "output": 15,
-                        "cache_read": 0.3,
-                        "cache_write": 3.75
-                    },
-                    "claude-sonnet-4-5-20250929": {
-                        "input": 3,
-                        "output": 15,
-                        "cache_read": 0.3,
-                        "cache_write": 3.75
+                    "claude-opus-5-6": {
+                        "input": 4,
+                        "output": 20,
+                        "cache_read": 0.2,
+                        "cache_write": 5
                     },
                     "claude-sonnet-4-6": {
                         "input": 3,
@@ -134,6 +128,12 @@
                         "output": 10,
                         "cache_read": 0.1,
                         "cache_write": 2.5
+                    },
+                    "claude-sonnet-5-6": {
+                        "input": 2,
+                        "output": 10,
+                        "cache_read": 0.1,
+                        "cache_write": 2.5
                     }
                 }
             }
@@ -142,47 +142,47 @@
             "ok": true,
             "note": "",
             "data": {
-                "latest": "v2.12.0",
+                "latest": "v2.25.0",
                 "entries": [
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.12.0",
-                        "title": "v2.12.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.25.0",
+                        "title": "v2.25.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.11.0",
-                        "title": "v2.11.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.24.0",
+                        "title": "v2.24.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.10.0",
-                        "title": "v2.10.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.23.0",
+                        "title": "v2.23.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.9.0",
-                        "title": "v2.9.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.22.0",
+                        "title": "v2.22.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.8.0",
-                        "title": "v2.8.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.21.0",
+                        "title": "v2.21.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.7.0",
-                        "title": "v2.7.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.20.0",
+                        "title": "v2.20.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.6.0",
-                        "title": "v2.6.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.19.0",
+                        "title": "v2.19.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.5.0",
-                        "title": "v2.5.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.18.0",
+                        "title": "v2.18.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.4.0",
-                        "title": "v2.4.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.17.0",
+                        "title": "v2.17.0"
                     },
                     {
-                        "id": "tag:github.com,2008:Repository/590187800/v2.3.0",
-                        "title": "v2.3.0"
+                        "id": "tag:github.com,2008:Repository/590187800/v2.16.0",
+                        "title": "v2.16.0"
                     }
                 ]
             }

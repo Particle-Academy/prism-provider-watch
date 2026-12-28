@@ -18,14 +18,6 @@
                     {
                         "id": "1017",
                         "title": "#1017 Usage counts for Gemini vs. OpenAI are inconsistent in completionTokens. (@williamjulianvicary)"
-                    },
-                    {
-                        "id": "1016",
-                        "title": "#1016 Feature request: auto-convert string values to BackedEnum instances when tool handler parameters are typed as enums (@Ahrengot)"
-                    },
-                    {
-                        "id": "1015",
-                        "title": "#1015 feat(openai):  add support for the “text_verbosity” parameter in structured output (@Jimerson21)"
                     }
                 ]
             }
@@ -34,8 +26,24 @@
             "ok": true,
             "note": "",
             "data": {
-                "latest": "#1066 fix(deepseek): send the reasoning of a streamed tool call turn back (@skybleak333)",
+                "latest": "#1072 feat(gmi): add GMI Cloud provider (@KunalSiyag)",
                 "entries": [
+                    {
+                        "id": "1072",
+                        "title": "#1072 feat(gmi): add GMI Cloud provider (@KunalSiyag)"
+                    },
+                    {
+                        "id": "1071",
+                        "title": "#1071 fix: keep the request exception as the previous of PrismRateLimitedException (@Jeto143)"
+                    },
+                    {
+                        "id": "1070",
+                        "title": "#1070 fix(groq): don't crash on streamed tool calls without an id (@arkhan0072-dev)"
+                    },
+                    {
+                        "id": "1069",
+                        "title": "#1069 fix(mistral): read structured output text from reasoning model content parts (@arkhan0072-dev)"
+                    },
                     {
                         "id": "1066",
                         "title": "#1066 fix(deepseek): send the reasoning of a streamed tool call turn back (@skybleak333)"
@@ -101,20 +109,12 @@
                         "title": "#1041 fix(openrouter): handle malformed tool call arguments (@sean0407)"
                     },
                     {
-                        "id": "1038",
-                        "title": "#1038 fix: encode empty tool properties as JSON object instead of array (@heyzainali)"
-                    },
-                    {
                         "id": "1037",
                         "title": "#1037 fix(openai): support GPT-5.6 Luna structured mode (@johnmccombs1)"
                     },
                     {
                         "id": "1036",
                         "title": "#1036 fix(deepseek): don't drop streamed content deltas equal to \"0\" (@moaines)"
-                    },
-                    {
-                        "id": "1029",
-                        "title": "#1029 feat(openai): support GPT-5.6 structured output (@bradleybernard)"
                     },
                     {
                         "id": "1028",
@@ -147,14 +147,6 @@
                     {
                         "id": "999",
                         "title": "#999 feat(OpenAI): Enable structured output support for OpenAI gpt-5.4 mini and nano models (@aivis)"
-                    },
-                    {
-                        "id": "994",
-                        "title": "#994 fix(gemini,groq): include finish reason in unhandled finish reason exceptions (@datashaman)"
-                    },
-                    {
-                        "id": "988",
-                        "title": "#988 feat(anthropic): add fine-grained tool streaming support (@alexlampdeveloper)"
                     }
                 ]
             }
