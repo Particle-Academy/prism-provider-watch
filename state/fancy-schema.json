@@ -1,0 +1,311 @@
+{
+    "provider": "fancy-schema",
+    "sources": {
+        "validator-keywords": {
+            "ok": true,
+            "note": "",
+            "data": {
+                "report_removed": true,
+                "releases": {
+                    "fancy-schema": "v0.3.0",
+                    "fancy-schema-php": "v0.3.0"
+                },
+                "entries": [
+                    {
+                        "id": "annotation:fancy-schema-php:$comment",
+                        "title": "fancy-schema-php v0.3.0 accepts $comment as an annotation"
+                    },
+                    {
+                        "id": "annotation:fancy-schema-php:default",
+                        "title": "fancy-schema-php v0.3.0 accepts default as an annotation"
+                    },
+                    {
+                        "id": "annotation:fancy-schema-php:deprecated",
+                        "title": "fancy-schema-php v0.3.0 accepts deprecated as an annotation"
+                    },
+                    {
+                        "id": "annotation:fancy-schema-php:description",
+                        "title": "fancy-schema-php v0.3.0 accepts description as an annotation"
+                    },
+                    {
+                        "id": "annotation:fancy-schema-php:examples",
+                        "title": "fancy-schema-php v0.3.0 accepts examples as an annotation"
+                    },
+                    {
+                        "id": "annotation:fancy-schema-php:readOnly",
+                        "title": "fancy-schema-php v0.3.0 accepts readOnly as an annotation"
+                    },
+                    {
+                        "id": "annotation:fancy-schema-php:title",
+                        "title": "fancy-schema-php v0.3.0 accepts title as an annotation"
+                    },
+                    {
+                        "id": "annotation:fancy-schema-php:writeOnly",
+                        "title": "fancy-schema-php v0.3.0 accepts writeOnly as an annotation"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:$defs",
+                        "title": "fancy-schema-php v0.3.0 evaluates $defs"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:$id",
+                        "title": "fancy-schema-php v0.3.0 evaluates $id"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:$ref",
+                        "title": "fancy-schema-php v0.3.0 evaluates $ref"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:$schema",
+                        "title": "fancy-schema-php v0.3.0 evaluates $schema"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:additionalProperties",
+                        "title": "fancy-schema-php v0.3.0 evaluates additionalProperties"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:allOf",
+                        "title": "fancy-schema-php v0.3.0 evaluates allOf"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:anyOf",
+                        "title": "fancy-schema-php v0.3.0 evaluates anyOf"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:const",
+                        "title": "fancy-schema-php v0.3.0 evaluates const"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:enum",
+                        "title": "fancy-schema-php v0.3.0 evaluates enum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:exclusiveMaximum",
+                        "title": "fancy-schema-php v0.3.0 evaluates exclusiveMaximum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:exclusiveMinimum",
+                        "title": "fancy-schema-php v0.3.0 evaluates exclusiveMinimum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:items",
+                        "title": "fancy-schema-php v0.3.0 evaluates items"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:maximum",
+                        "title": "fancy-schema-php v0.3.0 evaluates maximum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:minLength",
+                        "title": "fancy-schema-php v0.3.0 evaluates minLength"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:minimum",
+                        "title": "fancy-schema-php v0.3.0 evaluates minimum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:not",
+                        "title": "fancy-schema-php v0.3.0 evaluates not"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:oneOf",
+                        "title": "fancy-schema-php v0.3.0 evaluates oneOf"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:properties",
+                        "title": "fancy-schema-php v0.3.0 evaluates properties"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:required",
+                        "title": "fancy-schema-php v0.3.0 evaluates required"
+                    },
+                    {
+                        "id": "keyword:fancy-schema-php:type",
+                        "title": "fancy-schema-php v0.3.0 evaluates type"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:$defs",
+                        "title": "fancy-schema v0.3.0 evaluates $defs"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:$ref",
+                        "title": "fancy-schema v0.3.0 evaluates $ref"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:additionalProperties",
+                        "title": "fancy-schema v0.3.0 evaluates additionalProperties"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:allOf",
+                        "title": "fancy-schema v0.3.0 evaluates allOf"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:anyOf",
+                        "title": "fancy-schema v0.3.0 evaluates anyOf"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:const",
+                        "title": "fancy-schema v0.3.0 evaluates const"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:else",
+                        "title": "fancy-schema v0.3.0 evaluates else"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:enum",
+                        "title": "fancy-schema v0.3.0 evaluates enum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:exclusiveMaximum",
+                        "title": "fancy-schema v0.3.0 evaluates exclusiveMaximum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:exclusiveMinimum",
+                        "title": "fancy-schema v0.3.0 evaluates exclusiveMinimum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:if",
+                        "title": "fancy-schema v0.3.0 evaluates if"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:items",
+                        "title": "fancy-schema v0.3.0 evaluates items"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:maxItems",
+                        "title": "fancy-schema v0.3.0 evaluates maxItems"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:maxLength",
+                        "title": "fancy-schema v0.3.0 evaluates maxLength"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:maxProperties",
+                        "title": "fancy-schema v0.3.0 evaluates maxProperties"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:maximum",
+                        "title": "fancy-schema v0.3.0 evaluates maximum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:minItems",
+                        "title": "fancy-schema v0.3.0 evaluates minItems"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:minLength",
+                        "title": "fancy-schema v0.3.0 evaluates minLength"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:minProperties",
+                        "title": "fancy-schema v0.3.0 evaluates minProperties"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:minimum",
+                        "title": "fancy-schema v0.3.0 evaluates minimum"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:multipleOf",
+                        "title": "fancy-schema v0.3.0 evaluates multipleOf"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:not",
+                        "title": "fancy-schema v0.3.0 evaluates not"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:oneOf",
+                        "title": "fancy-schema v0.3.0 evaluates oneOf"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:pattern",
+                        "title": "fancy-schema v0.3.0 evaluates pattern"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:patternProperties",
+                        "title": "fancy-schema v0.3.0 evaluates patternProperties"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:properties",
+                        "title": "fancy-schema v0.3.0 evaluates properties"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:propertyNames",
+                        "title": "fancy-schema v0.3.0 evaluates propertyNames"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:required",
+                        "title": "fancy-schema v0.3.0 evaluates required"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:then",
+                        "title": "fancy-schema v0.3.0 evaluates then"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:type",
+                        "title": "fancy-schema v0.3.0 evaluates type"
+                    },
+                    {
+                        "id": "keyword:fancy-schema:uniqueItems",
+                        "title": "fancy-schema v0.3.0 evaluates uniqueItems"
+                    }
+                ]
+            }
+        },
+        "versions": {
+            "ok": true,
+            "note": "",
+            "data": {
+                "report_removed": true,
+                "entries": [
+                    {
+                        "id": "npm:@particle-academy/fancy-schema@0.0.0",
+                        "title": "@particle-academy/fancy-schema@0.0.0 published on npm"
+                    },
+                    {
+                        "id": "npm:@particle-academy/fancy-schema@0.0.0-stage",
+                        "title": "@particle-academy/fancy-schema@0.0.0-stage published on npm"
+                    },
+                    {
+                        "id": "npm:@particle-academy/fancy-schema@0.3.0",
+                        "title": "@particle-academy/fancy-schema@0.3.0 published on npm"
+                    },
+                    {
+                        "id": "packagist:particle-academy/fancy-schema@v0.1.0",
+                        "title": "particle-academy/fancy-schema v0.1.0 published on Packagist"
+                    },
+                    {
+                        "id": "packagist:particle-academy/fancy-schema@v0.2.0",
+                        "title": "particle-academy/fancy-schema v0.2.0 published on Packagist"
+                    },
+                    {
+                        "id": "packagist:particle-academy/fancy-schema@v0.3.0",
+                        "title": "particle-academy/fancy-schema v0.3.0 published on Packagist"
+                    },
+                    {
+                        "id": "tag:Particle-Academy/fancy-schema-php@v0.1.0",
+                        "title": "Particle-Academy/fancy-schema-php tagged v0.1.0"
+                    },
+                    {
+                        "id": "tag:Particle-Academy/fancy-schema-php@v0.2.0",
+                        "title": "Particle-Academy/fancy-schema-php tagged v0.2.0"
+                    },
+                    {
+                        "id": "tag:Particle-Academy/fancy-schema-php@v0.3.0",
+                        "title": "Particle-Academy/fancy-schema-php tagged v0.3.0"
+                    },
+                    {
+                        "id": "tag:Particle-Academy/fancy-schema@v0.2.0",
+                        "title": "Particle-Academy/fancy-schema tagged v0.2.0"
+                    },
+                    {
+                        "id": "tag:Particle-Academy/fancy-schema@v0.2.1",
+                        "title": "Particle-Academy/fancy-schema tagged v0.2.1"
+                    },
+                    {
+                        "id": "tag:Particle-Academy/fancy-schema@v0.3.0",
+                        "title": "Particle-Academy/fancy-schema tagged v0.3.0"
+                    }
+                ]
+            }
+        }
+    }
+}
